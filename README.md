@@ -14,6 +14,60 @@ A modern, opinionated starter template for building fast, accessible, and AI-fri
 - Node.js v22.14.0 (as specified in `.nvmrc`)
 - npm (comes with Node.js)
 
+## Environment Setup
+
+This project uses **nvm (Node Version Manager)** to manage the Node.js version, similar to how Python projects use `venv` for virtual environments.
+
+### First-Time Setup
+
+1. **Install nvm** (if not already installed):
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
+```
+
+2. **Load nvm in your current terminal**:
+
+```bash
+source ~/.bashrc
+```
+
+3. **Navigate to the project directory and install the correct Node.js version**:
+
+```bash
+cd 10x-project
+nvm install
+```
+
+This will automatically read the `.nvmrc` file and install Node.js v22.14.0.
+
+4. **Install project dependencies**:
+
+```bash
+npm install
+```
+
+### Using the Environment in Future Sessions
+
+When you open a new terminal session:
+
+1. **Load nvm** (if not already loaded):
+
+```bash
+source ~/.bashrc
+```
+
+2. **Navigate to the project and activate the Node.js version**:
+
+```bash
+cd 10x-project
+nvm use
+```
+
+The `nvm use` command will automatically switch to the Node.js version specified in `.nvmrc` (v22.14.0).
+
+**Note:** The `node_modules` folder serves the same purpose as a Python virtual environment - it isolates your project's dependencies. You don't need to manually activate anything beyond ensuring you're using the correct Node.js version with `nvm use`.
+
 ## Getting Started
 
 1. Clone the repository:
